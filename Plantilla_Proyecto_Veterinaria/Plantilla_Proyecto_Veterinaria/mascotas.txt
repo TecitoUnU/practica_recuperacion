@@ -1,0 +1,3 @@
+Doggy;Perro;5;Miguel;20
+Bobby;Perro;2;Ange;20
+Manchas;Gato;2;David;10

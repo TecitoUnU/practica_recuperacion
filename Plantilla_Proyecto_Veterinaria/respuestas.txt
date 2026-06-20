@@ -1,0 +1,25 @@
+1. ¿Que errores tiene este código al ejecutarlo?  ¿Por qué ocurre?
+- Marcará un error en el console.WriteLine por qué falta un " y falta punto y coma al final
+La variable tipo nunca recibe un valor en el constructor
+Faltan llaves en el Main y sin esto no compila el código
+
+2. ¿Cómo mejoraria la clase Mascota en términos de encapsulamiento?
+- Se cambiarian los atributos que actualmente son publicos a las propiedades que son privadas
+
+3. ¿Qué implicaciones tiene que Mascota sea una clase y no un Struct y cual recomiendas?
+
+Al ser una clase los objetos se manejan por referencia, varias variables pueden apuntar a la misma mascota.
+- Una struct se copia completamente al asignarla. Se recomienda utilizar una clase por qué mascota es una entidad y
+puede tener mas datos y comportamientos en el futuro
+
+4. ¿Cómo usaría ToString() correctamente para mostrar toda la información?
+
+Se escribiría el metodo ToString dentro de la clase y dentro del main, esto hace qyue se muestre toda
+la información
+
+
+
+
+
+
+

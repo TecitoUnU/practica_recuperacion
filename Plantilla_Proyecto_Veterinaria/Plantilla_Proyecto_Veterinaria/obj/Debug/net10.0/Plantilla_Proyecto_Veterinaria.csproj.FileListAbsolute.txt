@@ -1,0 +1,14 @@
+C:\Users\Miguel Lool\Desktop\progra\Plantilla_Proyecto_Veterinaria\Plantilla_Proyecto_Veterinaria\bin\Debug\net10.0\Plantilla_Proyecto_Veterinaria.exe
+C:\Users\Miguel Lool\Desktop\progra\Plantilla_Proyecto_Veterinaria\Plantilla_Proyecto_Veterinaria\bin\Debug\net10.0\Plantilla_Proyecto_Veterinaria.deps.json
+C:\Users\Miguel Lool\Desktop\progra\Plantilla_Proyecto_Veterinaria\Plantilla_Proyecto_Veterinaria\bin\Debug\net10.0\Plantilla_Proyecto_Veterinaria.runtimeconfig.json
+C:\Users\Miguel Lool\Desktop\progra\Plantilla_Proyecto_Veterinaria\Plantilla_Proyecto_Veterinaria\bin\Debug\net10.0\Plantilla_Proyecto_Veterinaria.dll
+C:\Users\Miguel Lool\Desktop\progra\Plantilla_Proyecto_Veterinaria\Plantilla_Proyecto_Veterinaria\bin\Debug\net10.0\Plantilla_Proyecto_Veterinaria.pdb
+C:\Users\Miguel Lool\Desktop\progra\Plantilla_Proyecto_Veterinaria\Plantilla_Proyecto_Veterinaria\obj\Debug\net10.0\Plantilla_Proyecto_Veterinaria.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Miguel Lool\Desktop\progra\Plantilla_Proyecto_Veterinaria\Plantilla_Proyecto_Veterinaria\obj\Debug\net10.0\Plantilla_Proyecto_Veterinaria.AssemblyInfoInputs.cache
+C:\Users\Miguel Lool\Desktop\progra\Plantilla_Proyecto_Veterinaria\Plantilla_Proyecto_Veterinaria\obj\Debug\net10.0\Plantilla_Proyecto_Veterinaria.AssemblyInfo.cs
+C:\Users\Miguel Lool\Desktop\progra\Plantilla_Proyecto_Veterinaria\Plantilla_Proyecto_Veterinaria\obj\Debug\net10.0\Plantilla_Proyecto_Veterinaria.csproj.CoreCompileInputs.cache
+C:\Users\Miguel Lool\Desktop\progra\Plantilla_Proyecto_Veterinaria\Plantilla_Proyecto_Veterinaria\obj\Debug\net10.0\Plantilla_Proyecto_Veterinaria.dll
+C:\Users\Miguel Lool\Desktop\progra\Plantilla_Proyecto_Veterinaria\Plantilla_Proyecto_Veterinaria\obj\Debug\net10.0\refint\Plantilla_Proyecto_Veterinaria.dll
+C:\Users\Miguel Lool\Desktop\progra\Plantilla_Proyecto_Veterinaria\Plantilla_Proyecto_Veterinaria\obj\Debug\net10.0\Plantilla_Proyecto_Veterinaria.pdb
+C:\Users\Miguel Lool\Desktop\progra\Plantilla_Proyecto_Veterinaria\Plantilla_Proyecto_Veterinaria\obj\Debug\net10.0\Plantilla_Proyecto_Veterinaria.genruntimeconfig.cache
+C:\Users\Miguel Lool\Desktop\progra\Plantilla_Proyecto_Veterinaria\Plantilla_Proyecto_Veterinaria\obj\Debug\net10.0\ref\Plantilla_Proyecto_Veterinaria.dll
